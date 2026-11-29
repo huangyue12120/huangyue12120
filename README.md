@@ -43,21 +43,21 @@
   <tr>
     <!-- WEEKLY_SIGNAL_START -->
     <td width="50%" valign="top">
-      <pre style="font-family:monospace;white-space:pre;overflow-x:auto;">+- WEEKLY SIGNAL · W47 --------------------+
-|2026-11-16 -&gt; 2026-11-22 · UTC+8          |
+      <pre style="font-family:monospace;white-space:pre;overflow-x:auto;">+- WEEKLY SIGNAL · W48 --------------------+
+|2026-11-23 -&gt; 2026-11-29 · UTC+8          |
 +---------------+--------------------------+
-|     /\_/\     |01 Deadcells-ST… #####   7|
-|    /     \    |                          |
-|   (  o o  )   |                          |
+|     /\_/\     |-- no public commits --   |
+|    /@@   @\   |                          |
+|   ( o   o )   |                          |
 |   /   ^   \   |                          |
-|  /         \  |                          |
-| (           ) |total commits 7           |
-|  \   |   /    |active days 2 / 7         |
-|   `--m-m--'   |repos touched 1           |
-|  [WHITE CAT]  |busiest 11-17 · 6         |
+|  / @@   @  \  |                          |
+| (    @@     ) |total commits 0           |
+|  \ @ | @@ /   |active days 0 / 7         |
+|   `--m-m--'   |repos touched 0           |
+|   [COW CAT]   |busiest --                |
 +---------------+--------------------------+
-|average: 3.5 commits / active day         |
-|top share: 100% · Deadcells-STS2          |
+|average: 0.0 commits / active day         |
+|top share: 0% · --                        |
 +------------------------------------------+</pre>
     </td>
     <!-- WEEKLY_SIGNAL_END -->
