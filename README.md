@@ -43,21 +43,21 @@
   <tr>
     <!-- WEEKLY_SIGNAL_START -->
     <td width="50%" valign="top">
-      <pre style="font-family:monospace;white-space:pre;overflow-x:auto;">+- WEEKLY SIGNAL · W51 --------------------+
-|2026-12-14 -&gt; 2026-12-20 · UTC+8          |
+      <pre style="font-family:monospace;white-space:pre;overflow-x:auto;">+- WEEKLY SIGNAL · W52 --------------------+
+|2026-12-21 -&gt; 2026-12-27 · UTC+8          |
 +---------------+--------------------------+
-|  +---------+  |01 Learning-Atl… #####   6|
-|  |  /\_/\  |  |                          |
-|  | ( o.o ) |  |                          |
-|  |  &gt; ^ &lt;  |  |                          |
-|  |         |  |                          |
-|  +---------+  |total commits 6           |
-|      ||       |active days 2 / 7         |
-|   do not ship |repos touched 1           |
-|   [BOX CAT]   |busiest 12-17 · 5         |
+|               |01 Learning-Atl… #####   4|
+|               |02 Deadcells-ST… ##...   2|
+|   |\     /|   |                          |
+|   | \___/ |   |                          |
+|   |  o o  |   |                          |
+|---|   ^   |---|total commits 6           |
+|   |______/    |active days 2 / 7         |
+|               |repos touched 2           |
+|  [PEEK CAT]   |busiest 12-26 · 4         |
 +---------------+--------------------------+
 |average: 3.0 commits / active day         |
-|top share: 100% · Learning-Atlas          |
+|top share: 67% · Learning-Atlas           |
 +------------------------------------------+</pre>
     </td>
     <!-- WEEKLY_SIGNAL_END -->
