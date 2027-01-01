@@ -64,7 +64,7 @@
     <!-- YEARLY_SIGNAL_START -->
     <td width="50%" valign="top">
       <pre style="font-family:monospace;white-space:pre;overflow-x:auto;">+- YEARLY ORBIT · 2027 --------------------+
-|2027-01-01 -&gt; 2026-12-31 · UTC+8          |
+|2027-01-01 -&gt; 2027-01-01 · UTC+8          |
 +------------------------------------------+
 |profile commits                          0|
 |active repositories                      0|
@@ -77,7 +77,7 @@
 |language 03  JavaScript    20% · 1        |
 +------------------------------------------+
 |source: GitHub contribution graph         |
-|through: 2026-12-31 · UTC+8               |
+|through: 2027-01-01 · UTC+8               |
 +------------------------------------------+</pre>
     </td>
     <!-- YEARLY_SIGNAL_END -->
